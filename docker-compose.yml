@@ -1,0 +1,11 @@
+services:
+  scraper:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    # Example: run only your custom source
+    # command: ["--sources", "custom_example", "--no-fuzzy"]

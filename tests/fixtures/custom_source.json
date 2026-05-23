@@ -1,0 +1,19 @@
+{
+  "companies": [
+    {
+      "name": "Acme Labs",
+      "website": "https://acme.example.com",
+      "description": "Test company A",
+      "linkedin": "acme-labs",
+      "category": "SaaS",
+      "city": "Tel Aviv"
+    },
+    {
+      "name": "Beta Systems",
+      "website": "https://beta.example.org",
+      "description": "Test company B",
+      "category": "Cybersecurity",
+      "city": "Haifa"
+    }
+  ]
+}

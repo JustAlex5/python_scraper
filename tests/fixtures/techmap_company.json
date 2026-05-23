@@ -1,0 +1,20 @@
+{
+  "name": "Fixture Techmap Co",
+  "description": "A fixture company for unit tests",
+  "websiteUrl": "https://fixture-techmap.example.com",
+  "linkedinId": "fixture-techmap",
+  "crunchbaseId": "fixture-techmap",
+  "ivcId": "IVC-FIX-1",
+  "finderId": "finder-fix-1",
+  "categoryId": 16,
+  "size": "s",
+  "isMultinational": false,
+  "isActive": true,
+  "addresses": [
+    {
+      "city": "Tel Aviv",
+      "lat": 32.07,
+      "lon": 34.78
+    }
+  ]
+}

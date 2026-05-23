@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+venv
+__pycache__
+.pytest_cache
+.coverage
+htmlcov
+.env
+data/raw
+data/output
+logs
+screenshots
+tests
+*.md
+.cursor

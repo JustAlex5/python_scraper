@@ -1,0 +1,16 @@
+[
+  {
+    "name": "SpyCo One",
+    "website": "https://spyco1.example.com",
+    "description": "Fixture spynation 1",
+    "linkedin": "spyco-one",
+    "sector": "FinTech"
+  },
+  {
+    "name": "SpyCo Two",
+    "url": "https://spyco2.example.com",
+    "description": "Fixture spynation 2",
+    "linkedinId": "spyco-two",
+    "category": "EdTech"
+  }
+]
