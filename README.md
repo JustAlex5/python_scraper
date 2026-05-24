@@ -93,6 +93,22 @@ cp .env.example .env
 # edit .env with your tokens
 ```
 
+**StartupNationCentral Finder login** (for full ~7,000 results):
+
+```bash
+# In .env — email/password (recommended; no manual token copy)
+FINDER_EMAIL=you@company.com
+FINDER_PASSWORD=your-password
+
+# Or paste a Bearer token from browser DevTools
+# FINDER_TOKEN=1|...
+
+# If Cloudflare blocks API login, use browser login:
+# FINDER_USE_PLAYWRIGHT_LOGIN=1
+```
+
+Then run: `python main.py --sources startup_nation`
+
 ---
 
 ## Quick Start (no login required — ~9,000 companies)
