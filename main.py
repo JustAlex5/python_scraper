@@ -77,7 +77,11 @@ SOURCE_MAP = {
     "startup_nation": (
         "sources.startup_nation",
         "scrape",
-        {"token": os.getenv("FINDER_TOKEN", "")},
+        {
+            "token": os.getenv("FINDER_TOKEN", ""),
+            "email": os.getenv("FINDER_EMAIL", ""),
+            "password": os.getenv("FINDER_PASSWORD", ""),
+        },
     ),
     "ivc": ("sources.ivc_online", "scrape", {}),
     "geektime": ("sources.geektime", "scrape", {}),
